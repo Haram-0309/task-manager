@@ -11,6 +11,18 @@ A python-based task management system that lets the user create, view, update, a
 - statistics view 
 - Persistent data storage (JSON)
 - Error handling for invalid inputs
+## folder Structure
+task-management-system/
+├── main.py
+├── tasks.json
+├── README.md
+└── images/
+    └── add-task.png
+
+
+## UI command line
+<img width="622" height="353" alt="Screenshot 2025-12-27 at 12 53 00 PM" src="https://github.com/user-attachments/assets/ca923a52-f67d-4762-8f5e-178fecc999e1" />
+
 
 ## Installation
 1. Ensure Python 3.8+ is installed
@@ -20,4 +32,4 @@ A python-based task management system that lets the user create, view, update, a
 ## Usage
 Run the application:
 ```bash
-python main.py
+python main.py || python3 main.py
